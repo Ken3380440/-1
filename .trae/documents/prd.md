@@ -1,87 +1,87 @@
 ## 1. Product Overview
-Python学习练习网站是一个交互式平台，帮助用户通过实践项目学习Python编程。
-- 提供10个精心设计的Python练习项目，涵盖基础到进阶的编程概念
-- 目标用户为Python初学者和想要提升编程技能的学习者
+商务数据与分析学习网站是一个交互式平台，帮助用户学习数据分析、商务智能和数据可视化技能。
+- 提供结构化的学习章节，涵盖Python数据分析、SQL查询、数据可视化等内容
+- 每个章节包含理论讲解、代码练习和互动测验
+- 目标用户为商务分析师、数据爱好者和希望提升数据技能的职场人士
 
 ## 2. Core Features
 
 ### 2.1 User Roles
 | Role | Registration Method | Core Permissions |
 |------|---------------------|------------------|
-| Guest User | No registration required | Access all practice projects, view solutions |
-| Registered User | Email registration | Save progress, track completed projects |
+| Guest User | No registration required | Access all learning content, practice code |
+| Registered User | Email registration | Save progress, track completed chapters |
 
 ### 2.2 Feature Module
-1. **Home page**: hero section, navigation, project list, difficulty filter
-2. **Project detail page**: project description, task requirements, code editor, solution checker
-3. **Progress page**: completed projects, learning statistics
+1. **Home page**: hero section, navigation, chapter list, learning progress
+2. **Chapter page**: theory content, code editor, interactive exercises
+3. **Practice page**: hands-on coding challenges, real-time feedback
+4. **Quiz page**: multiple-choice questions, instant scoring
 
 ### 2.3 Page Details
 | Page Name | Module Name | Feature description |
 |-----------|-------------|---------------------|
-| Home page | Hero section | Introduction to the platform, key features highlight |
-| Home page | Project list | Display 10 practice projects with title, difficulty, and brief description |
-| Home page | Difficulty filter | Filter projects by beginner, intermediate, advanced levels |
-| Project detail page | Project description | Detailed explanation of the project, learning objectives |
-| Project detail page | Task requirements | Step-by-step instructions for completing the project |
-| Project detail page | Code editor | Interactive code editor with syntax highlighting, run button |
-| Project detail page | Solution checker | Verify user's code against test cases, provide feedback |
-| Project detail page | Solution guide | Detailed explanation of the solution, best practices |
-| Progress page | Completed projects | List of projects user has successfully completed |
-| Progress page | Learning statistics | Visual representation of progress, skill areas covered |
+| Home page | Hero section | Introduction to data analytics learning path |
+| Home page | Chapter list | Display all learning chapters with progress indicators |
+| Chapter page | Theory section | Detailed explanations with examples |
+| Chapter page | Code editor | Interactive Python/SQL editor with syntax highlighting |
+| Chapter page | Exercises | Practice problems with auto-grading |
+| Practice page | Coding challenges | Real-world data analysis scenarios |
+| Quiz page | Multiple-choice questions | Test knowledge with immediate feedback |
 
 ## 3. Core Process
 User flow:
 1. User visits the home page
-2. Browses available practice projects
-3. Selects a project based on interest or difficulty
-4. Reads the project description and requirements
-5. Writes code in the interactive editor
-6. Runs code to check for correctness
-7. Receives feedback on code quality and correctness
-8. Views solution guide if needed
-9. Marks project as completed
-10. Tracks progress on the progress page
+2. Views chapter list and learning path
+3. Selects a chapter to learn
+4. Reads theory content
+5. Practices coding in interactive editor
+6. Completes exercises
+7. Takes quiz to assess understanding
+8. Tracks progress across chapters
 
 ```mermaid
 flowchart TD
-    A["Home Page"] --> B["Browse Projects"]
-    B --> C["Select Project"]
-    C --> D["Read Requirements"]
-    D --> E["Write Code"]
-    E --> F["Run Code"]
-    F --> G{"Code Correct?"}
-    G -->|"Yes"| H["Mark Complete"]
-    G -->|"No"| E
-    H --> I["View Progress"]
-    F --> J["View Solution"]
-    J --> E
+    A["Home Page"] --> B["Browse Chapters"]
+    B --> C["Select Chapter"]
+    C --> D["Read Theory"]
+    D --> E["Practice Code"]
+    E --> F["Complete Exercises"]
+    F --> G["Take Quiz"]
+    G --> H{"Pass?"}
+    H -->|"Yes"| I["Mark Complete"]
+    H -->|"No"| E
+    I --> J["Next Chapter"]
 ```
 
 ## 4. User Interface Design
 ### 4.1 Design Style
-- Primary color: #4A90E2 (Python blue)
-- Secondary color: #50E3C2 (teal accent)
-- Button style: Rounded corners, subtle hover effects
-- Font: Inter (sans-serif) for clean readability
-- Layout style: Card-based design with generous whitespace
-- Icon style: Modern, minimalist icons with Python-themed elements
+- Primary color: #2563EB (professional blue)
+- Secondary color: #059669 (teal accent for success)
+- Button style: Clean, rounded corners, subtle hover effects
+- Font: Inter (modern sans-serif)
+- Layout style: Card-based with clear information hierarchy
+- Icon style: Modern, data-themed icons
 
 ### 4.2 Page Design Overview
 | Page Name | Module Name | UI Elements |
 |-----------|-------------|-------------|
-| Home page | Hero section | Large Python logo, catchy headline, CTA button, subtle code animation |
-| Home page | Project list | Grid of cards with project title, difficulty badge, brief description, "Start Project" button |
-| Project detail page | Code editor | Syntax-highlighted editor, line numbers, run button, output console |
-| Project detail page | Solution checker | Green checkmarks for correct solutions, red X for errors, detailed feedback messages |
-| Progress page | Learning statistics | Progress bar, skill radar chart, completion timeline |
+| Home page | Hero section | Data visualization graphics, CTA buttons |
+| Home page | Chapter cards | Progress bars, difficulty indicators |
+| Chapter page | Content layout | Left sidebar navigation, right content area |
+| Chapter page | Code editor | Monaco Editor with run button, output panel |
+| Practice page | Challenge cards | Problem statements, solution area |
 
 ### 4.3 Responsiveness
 - Desktop-first design with mobile-adaptive layout
 - Collapsible navigation for mobile devices
-- Code editor adjusts to screen size, with vertical layout on mobile
-- Touch-optimized buttons and interactive elements
+- Touch-optimized interactive elements
 
-### 4.4 3D Scene Guidance
-- Optional: 3D Python logo on the hero section
-- Subtle animations for page transitions and code execution feedback
+## 5. Learning Chapters
+1. **数据分析基础**: 数据类型、统计概念、数据清洗
+2. **Python数据分析**: Pandas、NumPy、数据操作
+3. **SQL查询**: 查询语法、聚合函数、连接操作
+4. **数据可视化**: Matplotlib、Seaborn、Tableau基础
+5. **商务智能**: 报表制作、仪表盘设计
+6. **机器学习入门**: 回归分析、分类算法
+7. **实战项目**: 销售数据分析、客户行为分析
